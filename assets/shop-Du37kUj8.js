@@ -1,0 +1,1 @@
+var e=[],t=[`gmail.com`,`outlook.com`,`hotmail.com`,`live.com`,`msn.com`,`outlook.sa`,`yahoo.com`,`ymail.com`,`yahoo.co.uk`,`yahoo.fr`,`icloud.com`,`me.com`,`mac.com`,`proton.me`,`protonmail.com`,`aol.com`,`zoho.com`,`gmx.com`];export{t as n,e as t};
